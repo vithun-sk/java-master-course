@@ -1,0 +1,57 @@
+ARRAY
+arr[i]                  O(1)
+search                  O(n)
+sort                    O(n log n)
+binary search           O(log n)
+
+
+ARRAYLIST
+get()                   O(1)
+set()                   O(1)
+add(end)                O(1) amortized
+add(index)              O(n)
+remove(index)           O(n)
+contains()              O(n)
+
+
+HASHSET
+add()                   O(1) average
+remove()                O(1) average
+contains()              O(1) average
+
+
+LINKEDHASHSET
+add()                   O(1) average
+remove()                O(1) average
+contains()              O(1) average
+
+
+TREESET
+add()                   O(log n)
+remove()                O(log n)
+contains()              O(log n)
+first()/last()          O(1)
+lower()/higher()        O(log n)
+floor()/ceiling()       O(log n)
+
+
+HASHMAP
+put()                   O(1) average
+get()                   O(1) average
+containsKey()            O(1) average
+remove()                O(1) average
+
+
+SORTING
+Arrays.sort()           O(n log n)
+Collections.sort()      O(n log n)
+
+
+BINARY SEARCH
+binarySearch()          O(log n)
+
+
+
+Best Case to Worst Case
+
+O(1)-->O(log n)-->O(n)-->O(n log n)-->O(n²)-->O(2ⁿ)
